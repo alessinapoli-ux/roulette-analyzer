@@ -1,0 +1,11183 @@
+{
+  "pesos": {
+    "cuña": 4.0,
+    "suma": 4.0,
+    "frecuencia": 4.0,
+    "calientes": 4.0,
+    "frios": 4.0
+  },
+  "historial_rondas": [
+    {
+      "prediccion": [
+        0,
+        7,
+        9,
+        12,
+        3,
+        4,
+        5,
+        8,
+        10,
+        14
+      ],
+      "resultado": 15,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        7,
+        9,
+        12,
+        3,
+        4,
+        5,
+        8,
+        10,
+        14
+      ],
+      "resultado": 12,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        7,
+        9,
+        12,
+        3,
+        4,
+        5,
+        8,
+        10,
+        14
+      ],
+      "resultado": 26,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        7,
+        9,
+        12,
+        3,
+        4,
+        5,
+        8,
+        10,
+        14
+      ],
+      "resultado": 25,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        7,
+        9,
+        12,
+        3,
+        4,
+        5,
+        8,
+        10,
+        14
+      ],
+      "resultado": 33,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        12,
+        0,
+        9,
+        3,
+        28,
+        26,
+        35,
+        14,
+        2
+      ],
+      "resultado": 33,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        12,
+        0,
+        9,
+        3,
+        28,
+        26,
+        35,
+        14,
+        2,
+        4,
+        6,
+        17,
+        19,
+        22
+      ],
+      "resultado": 8,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        12,
+        0,
+        9,
+        3,
+        28,
+        26,
+        35,
+        14,
+        2,
+        4,
+        6,
+        17,
+        19,
+        22
+      ],
+      "resultado": 10,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        7,
+        9,
+        12,
+        14,
+        27,
+        8,
+        10,
+        15,
+        19,
+        22,
+        23,
+        26,
+        28,
+        31
+      ],
+      "resultado": 27,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        8,
+        10,
+        12,
+        9,
+        23,
+        0,
+        15,
+        19,
+        22,
+        26,
+        28,
+        31,
+        32,
+        25
+      ],
+      "resultado": 5,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        8,
+        10,
+        12,
+        9,
+        23,
+        0,
+        15,
+        19,
+        22,
+        26,
+        28,
+        31,
+        32,
+        25
+      ],
+      "resultado": 9,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        8,
+        10,
+        12,
+        9,
+        23,
+        0,
+        15,
+        19,
+        22,
+        26,
+        28,
+        31,
+        32,
+        25
+      ],
+      "resultado": 19,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        8,
+        10,
+        12,
+        9,
+        23,
+        0,
+        15,
+        19,
+        22,
+        26,
+        28,
+        31,
+        32,
+        25
+      ],
+      "resultado": 7,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        8,
+        10,
+        12,
+        9,
+        23,
+        0,
+        15,
+        19,
+        22,
+        26,
+        28,
+        31,
+        32,
+        25
+      ],
+      "resultado": 14,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        9,
+        8,
+        10,
+        12,
+        22,
+        31,
+        7,
+        18,
+        29,
+        23,
+        0,
+        3,
+        4,
+        15,
+        26
+      ],
+      "resultado": 14,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        9,
+        8,
+        10,
+        12,
+        22,
+        31,
+        7,
+        18,
+        29,
+        23,
+        0,
+        3,
+        4,
+        15,
+        26
+      ],
+      "resultado": 14,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        9,
+        8,
+        10,
+        12,
+        22,
+        31,
+        7,
+        18,
+        29,
+        23,
+        0,
+        3,
+        4,
+        15,
+        26
+      ],
+      "resultado": 2,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        9,
+        8,
+        10,
+        12,
+        22,
+        31,
+        7,
+        18,
+        29,
+        23,
+        0,
+        3,
+        4,
+        15,
+        26
+      ],
+      "resultado": 5,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        9,
+        8,
+        10,
+        12,
+        22,
+        31,
+        7,
+        18,
+        29,
+        23,
+        0,
+        3,
+        4,
+        15,
+        26
+      ],
+      "resultado": 9,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "calientes"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        33,
+        9,
+        8,
+        10,
+        1,
+        16,
+        18,
+        22,
+        31,
+        29,
+        23,
+        14,
+        12,
+        25
+      ],
+      "resultado": 9,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        33,
+        9,
+        8,
+        10,
+        1,
+        16,
+        18,
+        22,
+        31,
+        29,
+        23,
+        14,
+        12,
+        25,
+        24,
+        7,
+        19,
+        5,
+        2
+      ],
+      "resultado": 14,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        33,
+        9,
+        8,
+        10,
+        1,
+        16,
+        18,
+        22,
+        31,
+        29,
+        23,
+        14,
+        12,
+        25,
+        24,
+        7,
+        19,
+        5,
+        2
+      ],
+      "resultado": 9,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        33,
+        9,
+        8,
+        10,
+        1,
+        16,
+        18,
+        22,
+        31,
+        29,
+        23,
+        14,
+        12,
+        25,
+        24,
+        7,
+        19,
+        5,
+        2
+      ],
+      "resultado": 32,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        33,
+        9,
+        8,
+        10,
+        1,
+        16,
+        18,
+        22,
+        31,
+        29,
+        23,
+        14,
+        12,
+        25,
+        24,
+        7,
+        19,
+        5,
+        2
+      ],
+      "resultado": 25,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        33,
+        1,
+        16,
+        14,
+        9,
+        25,
+        18,
+        22,
+        29,
+        31,
+        2,
+        8,
+        10,
+        6,
+        17,
+        34,
+        23,
+        7,
+        12
+      ],
+      "resultado": 25,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        33,
+        1,
+        16,
+        14,
+        9,
+        25,
+        18,
+        22,
+        29,
+        31,
+        2,
+        8,
+        10,
+        6,
+        17,
+        34,
+        23,
+        7,
+        12
+      ],
+      "resultado": 26,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        33,
+        1,
+        16,
+        14,
+        9,
+        25,
+        18,
+        22,
+        29,
+        31,
+        2,
+        8,
+        10,
+        6,
+        17,
+        34,
+        23,
+        7,
+        12
+      ],
+      "resultado": 0,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        33,
+        1,
+        16,
+        14,
+        9,
+        25,
+        18,
+        22,
+        29,
+        31,
+        2,
+        8,
+        10,
+        6,
+        17,
+        34,
+        23,
+        7,
+        12
+      ],
+      "resultado": 17,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        35,
+        12,
+        26,
+        28,
+        3,
+        7,
+        18
+      ],
+      "resultado": 30,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        35,
+        12,
+        26,
+        28,
+        3,
+        7,
+        18
+      ],
+      "resultado": 36,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        35,
+        12,
+        26,
+        28,
+        3,
+        7,
+        18
+      ],
+      "resultado": 1,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        35,
+        12,
+        26,
+        28,
+        3,
+        7,
+        18,
+        29,
+        1,
+        11
+      ],
+      "resultado": 8,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        35,
+        12,
+        26,
+        28,
+        3,
+        7,
+        18,
+        29,
+        1,
+        11
+      ],
+      "resultado": 6,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        25,
+        0,
+        26,
+        35,
+        3,
+        28
+      ],
+      "resultado": 20,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        25,
+        0,
+        26,
+        35,
+        3,
+        28
+      ],
+      "resultado": 2,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        25,
+        0,
+        26,
+        35,
+        3,
+        28
+      ],
+      "resultado": 7,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        25,
+        0,
+        26,
+        35,
+        3,
+        28
+      ],
+      "resultado": 8,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        25,
+        0,
+        26,
+        35,
+        3,
+        28
+      ],
+      "resultado": 34,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        26,
+        35,
+        3,
+        28,
+        7,
+        25
+      ],
+      "resultado": 12,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        26,
+        35,
+        3,
+        28,
+        7,
+        25
+      ],
+      "resultado": 28,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        26,
+        35,
+        3,
+        28,
+        7,
+        25
+      ],
+      "resultado": 0,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        26,
+        35,
+        3,
+        28,
+        7,
+        25
+      ],
+      "resultado": 8,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        26,
+        35,
+        3,
+        28,
+        7,
+        25,
+        2
+      ],
+      "resultado": 1,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        28,
+        12,
+        3,
+        26,
+        35,
+        7,
+        25,
+        2
+      ],
+      "resultado": 3,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        28,
+        12,
+        3,
+        26,
+        35,
+        7,
+        25,
+        2
+      ],
+      "resultado": 35,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        28,
+        12,
+        3,
+        26,
+        35,
+        7,
+        25,
+        2,
+        8,
+        0,
+        18
+      ],
+      "resultado": 27,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        28,
+        12,
+        3,
+        26,
+        35,
+        7,
+        25,
+        2,
+        8,
+        0,
+        18
+      ],
+      "resultado": 21,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        28,
+        12,
+        3,
+        26,
+        35,
+        7,
+        25,
+        2,
+        8,
+        0,
+        18
+      ],
+      "resultado": 6,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        7,
+        26,
+        3,
+        28,
+        35,
+        2,
+        25,
+        0,
+        15,
+        18
+      ],
+      "resultado": 1,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        7,
+        26,
+        3,
+        28,
+        35,
+        2,
+        25,
+        0,
+        15,
+        18
+      ],
+      "resultado": 21,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        7,
+        26,
+        3,
+        28,
+        35,
+        2,
+        25,
+        0,
+        15,
+        18
+      ],
+      "resultado": 28,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        7,
+        26,
+        3,
+        28,
+        35,
+        2,
+        25,
+        0,
+        15,
+        18,
+        4,
+        17,
+        19,
+        32,
+        6,
+        21,
+        34,
+        11,
+        29,
+        5
+      ],
+      "resultado": 20,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        7,
+        26,
+        3,
+        28,
+        35,
+        2,
+        25,
+        0,
+        15,
+        18,
+        4,
+        17,
+        19,
+        32,
+        6,
+        21,
+        34,
+        11,
+        29,
+        5
+      ],
+      "resultado": 34,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        0,
+        2,
+        25,
+        7,
+        14,
+        16,
+        26,
+        33,
+        3,
+        20,
+        28,
+        35,
+        15,
+        1,
+        18,
+        4,
+        17,
+        19,
+        32,
+        6
+      ],
+      "resultado": 27,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        0,
+        2,
+        25,
+        7,
+        14,
+        16,
+        26,
+        33,
+        3,
+        20,
+        28,
+        35,
+        15,
+        1,
+        18,
+        4,
+        17,
+        19,
+        32,
+        6
+      ],
+      "resultado": 0,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        0,
+        2,
+        25,
+        7,
+        14,
+        16,
+        26,
+        33,
+        3,
+        20,
+        28,
+        35,
+        15,
+        1,
+        18,
+        4,
+        17,
+        19,
+        32,
+        6
+      ],
+      "resultado": 32,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        0,
+        2,
+        25,
+        7,
+        14,
+        16,
+        26,
+        33,
+        3,
+        20,
+        28,
+        35,
+        15,
+        1,
+        18,
+        4,
+        17,
+        19,
+        32,
+        6
+      ],
+      "resultado": 23,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        0,
+        2,
+        25,
+        7,
+        14,
+        16,
+        26,
+        33,
+        3
+      ],
+      "resultado": 15,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        15,
+        4,
+        19,
+        21,
+        32,
+        2,
+        25,
+        18,
+        14
+      ],
+      "resultado": 6,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        15,
+        4,
+        19,
+        21,
+        32,
+        2,
+        25,
+        18,
+        14
+      ],
+      "resultado": 32,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        15,
+        4,
+        19,
+        21,
+        32,
+        2,
+        25,
+        18,
+        14
+      ],
+      "resultado": 20,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        0,
+        15,
+        19,
+        21,
+        32,
+        6,
+        8,
+        12,
+        35,
+        9,
+        11,
+        16,
+        18,
+        7,
+        10,
+        17,
+        23,
+        24,
+        25,
+        26,
+        28,
+        34,
+        2,
+        3,
+        5,
+        1,
+        13
+      ],
+      "resultado": 15,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        0,
+        15,
+        19,
+        21,
+        32,
+        6,
+        8,
+        12,
+        35,
+        9,
+        11,
+        16,
+        18,
+        7,
+        10,
+        17,
+        23,
+        24,
+        25,
+        26,
+        28,
+        34,
+        2,
+        3,
+        5,
+        1,
+        13
+      ],
+      "resultado": 6,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        0,
+        15,
+        19,
+        21,
+        32,
+        6,
+        8,
+        12,
+        35,
+        9,
+        11,
+        16,
+        18,
+        7,
+        10,
+        17,
+        23,
+        24,
+        25,
+        26,
+        28,
+        34,
+        2,
+        3,
+        5,
+        1,
+        13
+      ],
+      "resultado": 2,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        0,
+        15,
+        19,
+        21,
+        32,
+        6,
+        8,
+        12,
+        35,
+        9,
+        11,
+        16,
+        18,
+        7,
+        10,
+        17,
+        23,
+        24,
+        25,
+        26,
+        28,
+        34,
+        2,
+        3,
+        5,
+        1,
+        13
+      ],
+      "resultado": 36,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        0,
+        15,
+        19,
+        21,
+        32,
+        6,
+        8,
+        12,
+        35,
+        9,
+        11,
+        16,
+        18,
+        7,
+        10,
+        17,
+        23,
+        24,
+        25,
+        26,
+        28,
+        34,
+        2,
+        3,
+        5,
+        1,
+        13
+      ],
+      "resultado": 33,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        6,
+        0,
+        17,
+        19,
+        21,
+        25,
+        32,
+        34,
+        15,
+        2,
+        11,
+        16,
+        1,
+        8,
+        12,
+        35,
+        9,
+        18,
+        7,
+        10,
+        13,
+        14,
+        20,
+        23,
+        24,
+        26,
+        27
+      ],
+      "resultado": 8,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        6,
+        0,
+        17,
+        19,
+        21,
+        25,
+        32,
+        34,
+        15,
+        2,
+        11,
+        16,
+        1,
+        8,
+        12,
+        35,
+        9,
+        18,
+        7,
+        10,
+        13,
+        14,
+        20,
+        23,
+        24,
+        26,
+        27
+      ],
+      "resultado": 25,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        6,
+        0,
+        17,
+        19,
+        21,
+        25,
+        32,
+        34,
+        15,
+        2,
+        11,
+        16,
+        1,
+        8,
+        12,
+        35,
+        9,
+        18,
+        7,
+        10,
+        13,
+        14,
+        20,
+        23,
+        24,
+        26,
+        27
+      ],
+      "resultado": 29,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        6,
+        0,
+        17,
+        19,
+        21,
+        25,
+        32,
+        34,
+        15,
+        2,
+        11,
+        16,
+        1,
+        8,
+        12,
+        35,
+        9,
+        18,
+        7,
+        10,
+        13,
+        14,
+        20,
+        23,
+        24,
+        26,
+        27
+      ],
+      "resultado": 3,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        6,
+        0,
+        17,
+        19,
+        21,
+        25,
+        32,
+        34,
+        15,
+        2,
+        11,
+        16,
+        1,
+        8,
+        12,
+        35,
+        9,
+        18,
+        7,
+        10,
+        13,
+        14,
+        20,
+        23,
+        24,
+        26,
+        27
+      ],
+      "resultado": 12,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        6,
+        4,
+        17,
+        34,
+        2,
+        25,
+        35,
+        12,
+        9,
+        11,
+        16,
+        18,
+        0,
+        7,
+        19,
+        21,
+        26,
+        28,
+        32,
+        3,
+        15,
+        1,
+        8,
+        5,
+        10,
+        13,
+        14,
+        20
+      ],
+      "resultado": 16,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        6,
+        4,
+        17,
+        34,
+        2,
+        25,
+        35,
+        12,
+        9,
+        11,
+        16,
+        18,
+        0,
+        7,
+        19,
+        21,
+        26,
+        28,
+        32,
+        3,
+        15,
+        1,
+        8,
+        5,
+        10,
+        13,
+        14,
+        20
+      ],
+      "resultado": 6,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "calientes"
+      ]
+    },
+    {
+      "prediccion": [
+        6,
+        4,
+        17,
+        34,
+        2,
+        25,
+        35,
+        12,
+        9,
+        11,
+        16,
+        18,
+        0,
+        7,
+        19,
+        21,
+        26,
+        28,
+        32,
+        3,
+        15,
+        1,
+        8,
+        5,
+        10,
+        13,
+        14,
+        20
+      ],
+      "resultado": 36,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        6,
+        4,
+        17,
+        34,
+        2,
+        25,
+        35,
+        12,
+        9,
+        11,
+        16,
+        18,
+        0,
+        7,
+        19,
+        21,
+        26,
+        28,
+        32,
+        3,
+        15,
+        1,
+        8,
+        5,
+        10,
+        13,
+        14,
+        20
+      ],
+      "resultado": 30,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        6,
+        4,
+        17,
+        34,
+        2,
+        25,
+        35,
+        12,
+        9,
+        11,
+        16,
+        18,
+        0,
+        7,
+        19,
+        21,
+        26,
+        28,
+        32,
+        3,
+        15,
+        1,
+        8,
+        5,
+        10,
+        13,
+        14,
+        20
+      ],
+      "resultado": 7,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        35,
+        12,
+        11,
+        16,
+        26,
+        28,
+        3,
+        7,
+        1,
+        6,
+        9,
+        18,
+        2,
+        13,
+        14,
+        17,
+        20,
+        27,
+        34,
+        25,
+        30,
+        33,
+        36,
+        8,
+        4,
+        5,
+        10,
+        22
+      ],
+      "resultado": 29,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        35,
+        12,
+        11,
+        16,
+        26,
+        28,
+        3,
+        7,
+        1,
+        6,
+        9,
+        18,
+        2,
+        13,
+        14,
+        17,
+        20,
+        27,
+        34,
+        25,
+        30,
+        33,
+        36,
+        8,
+        4,
+        5,
+        10,
+        22
+      ],
+      "resultado": 20,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        35,
+        12,
+        11,
+        16,
+        26,
+        28,
+        3,
+        7,
+        1,
+        6,
+        9,
+        18,
+        2,
+        13,
+        14,
+        17,
+        20,
+        27,
+        34,
+        25,
+        30,
+        33,
+        36,
+        8,
+        4,
+        5,
+        10,
+        22
+      ],
+      "resultado": 9,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        25,
+        2,
+        7,
+        12,
+        6,
+        17,
+        34,
+        8,
+        10,
+        0,
+        15,
+        19,
+        21,
+        26,
+        28,
+        32,
+        35,
+        3,
+        4,
+        9,
+        20,
+        23,
+        33,
+        1,
+        5,
+        11,
+        13,
+        14
+      ],
+      "resultado": 21,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        11,
+        1,
+        16,
+        20,
+        14,
+        33
+      ],
+      "resultado": 14,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        14,
+        11,
+        1,
+        16,
+        20,
+        33
+      ],
+      "resultado": 11,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        14,
+        11,
+        1,
+        16,
+        20,
+        33
+      ],
+      "resultado": 34,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        14,
+        11,
+        1,
+        16,
+        20,
+        33
+      ],
+      "resultado": 16,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        14,
+        11,
+        1,
+        16,
+        20,
+        33
+      ],
+      "resultado": 1,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        14,
+        20,
+        1,
+        16,
+        29,
+        33
+      ],
+      "resultado": 12,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        14,
+        20,
+        1,
+        16,
+        29,
+        33
+      ],
+      "resultado": 11,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "suma",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        14,
+        1,
+        16,
+        20,
+        29,
+        33
+      ],
+      "resultado": 3,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        14,
+        1,
+        16,
+        20,
+        29,
+        33
+      ],
+      "resultado": 36,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        14,
+        1,
+        16,
+        20,
+        29,
+        33
+      ],
+      "resultado": 21,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        13,
+        27,
+        30,
+        36,
+        14,
+        1
+      ],
+      "resultado": 20,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        13,
+        27,
+        30,
+        36,
+        14,
+        1
+      ],
+      "resultado": 13,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        13,
+        27,
+        30,
+        36,
+        14,
+        1
+      ],
+      "resultado": 24,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        13,
+        27,
+        30,
+        36,
+        14,
+        1
+      ],
+      "resultado": 35,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        13,
+        27,
+        30,
+        36,
+        14,
+        1
+      ],
+      "resultado": 14,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        14,
+        1,
+        3,
+        7,
+        12,
+        13
+      ],
+      "resultado": 21,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        14,
+        1,
+        3,
+        7,
+        12,
+        13
+      ],
+      "resultado": 28,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        14,
+        1,
+        3,
+        7,
+        12,
+        13
+      ],
+      "resultado": 26,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        14,
+        1,
+        3,
+        7,
+        12,
+        13
+      ],
+      "resultado": 25,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        14,
+        1,
+        3,
+        7,
+        12,
+        13
+      ],
+      "resultado": 28,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        3,
+        7,
+        12,
+        26,
+        28,
+        35,
+        29
+      ],
+      "resultado": 5,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        3,
+        7,
+        12,
+        26,
+        28,
+        35,
+        29
+      ],
+      "resultado": 31,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        3,
+        7,
+        12,
+        26,
+        28,
+        35,
+        29
+      ],
+      "resultado": 35,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        3,
+        7,
+        12,
+        26,
+        28,
+        35,
+        29
+      ],
+      "resultado": 32,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        3,
+        7,
+        12,
+        26,
+        28,
+        35,
+        29
+      ],
+      "resultado": 28,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        3,
+        7,
+        12,
+        26,
+        28,
+        35,
+        29
+      ],
+      "resultado": 8,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        3,
+        7,
+        12,
+        26,
+        28,
+        35,
+        29
+      ],
+      "resultado": 32,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        3,
+        7,
+        12,
+        26,
+        28,
+        35,
+        29
+      ],
+      "resultado": 29,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        3,
+        7,
+        12,
+        26,
+        28,
+        35,
+        29
+      ],
+      "resultado": 15,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        3,
+        7,
+        12,
+        26,
+        28,
+        35,
+        29
+      ],
+      "resultado": 24,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        0,
+        3,
+        4,
+        5,
+        7
+      ],
+      "resultado": 20,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        0,
+        3,
+        4,
+        5,
+        7
+      ],
+      "resultado": 35,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        0,
+        3,
+        4,
+        5,
+        7
+      ],
+      "resultado": 15,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        0,
+        3,
+        4,
+        5,
+        7
+      ],
+      "resultado": 30,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        0,
+        3,
+        4,
+        5,
+        7
+      ],
+      "resultado": 12,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        0,
+        3,
+        4,
+        7,
+        12,
+        15
+      ],
+      "resultado": 6,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        0,
+        3,
+        4,
+        7,
+        12,
+        15
+      ],
+      "resultado": 3,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        0,
+        3,
+        4,
+        7,
+        12,
+        15
+      ],
+      "resultado": 8,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        0,
+        3,
+        4,
+        7,
+        12,
+        15
+      ],
+      "resultado": 35,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        0,
+        3,
+        4,
+        7,
+        12,
+        15
+      ],
+      "resultado": 14,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        3,
+        7,
+        12,
+        26,
+        28,
+        35,
+        29
+      ],
+      "resultado": 20,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        3,
+        7,
+        12,
+        26,
+        28,
+        35,
+        29
+      ],
+      "resultado": 35,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        3,
+        7,
+        12,
+        26,
+        28,
+        35,
+        29
+      ],
+      "resultado": 23,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        3,
+        7,
+        12,
+        26,
+        28,
+        35,
+        29
+      ],
+      "resultado": 29,
+      "acierto": true,
+      "criterios_acertados": [
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        3,
+        7,
+        12,
+        26,
+        28,
+        35,
+        29
+      ],
+      "resultado": 17,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        3,
+        7,
+        12,
+        26,
+        28,
+        29,
+        35
+      ],
+      "resultado": 10,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        3,
+        7,
+        12,
+        26,
+        28,
+        29,
+        35
+      ],
+      "resultado": 36,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        3,
+        7,
+        12,
+        26,
+        28,
+        29,
+        35
+      ],
+      "resultado": 24,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        3,
+        7,
+        12,
+        26,
+        28,
+        29,
+        35
+      ],
+      "resultado": 13,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        3,
+        7,
+        12,
+        26,
+        28,
+        29,
+        35
+      ],
+      "resultado": 9,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        11,
+        31,
+        5,
+        8,
+        10,
+        23
+      ],
+      "resultado": 36,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        11,
+        31,
+        5,
+        8,
+        10,
+        23
+      ],
+      "resultado": 20,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        11,
+        31,
+        5,
+        8,
+        10,
+        23
+      ],
+      "resultado": 15,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        11,
+        31,
+        5,
+        8,
+        10,
+        23
+      ],
+      "resultado": 1,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        11,
+        31,
+        5,
+        8,
+        10,
+        23
+      ],
+      "resultado": 17,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        29,
+        2,
+        13,
+        27,
+        30,
+        36
+      ],
+      "resultado": 26,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        29,
+        2,
+        13,
+        27,
+        30,
+        36
+      ],
+      "resultado": 31,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        29,
+        2,
+        13,
+        27,
+        30,
+        36
+      ],
+      "resultado": 0,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        29,
+        2,
+        13,
+        27,
+        30,
+        36
+      ],
+      "resultado": 21,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        29,
+        2,
+        13,
+        27,
+        30,
+        36
+      ],
+      "resultado": 7,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        4,
+        31,
+        0,
+        15,
+        19,
+        21
+      ],
+      "resultado": 0,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        4,
+        31,
+        0,
+        15,
+        19,
+        21
+      ],
+      "resultado": 9,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        0,
+        4,
+        31,
+        15,
+        19,
+        21
+      ],
+      "resultado": 26,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        0,
+        4,
+        31,
+        15,
+        19,
+        21
+      ],
+      "resultado": 9,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        0,
+        4,
+        31,
+        15,
+        19,
+        21
+      ],
+      "resultado": 27,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        0,
+        4,
+        3,
+        7,
+        9
+      ],
+      "resultado": 19,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        0,
+        4,
+        3,
+        7,
+        9
+      ],
+      "resultado": 2,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        0,
+        4,
+        3,
+        7,
+        9
+      ],
+      "resultado": 12,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        0,
+        4,
+        3,
+        7,
+        9
+      ],
+      "resultado": 1,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        12,
+        19,
+        0,
+        3,
+        4
+      ],
+      "resultado": 27,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        12,
+        11,
+        31,
+        3,
+        7,
+        26
+      ],
+      "resultado": 35,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        12,
+        11,
+        31,
+        3,
+        7,
+        26
+      ],
+      "resultado": 7,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        12,
+        11,
+        31,
+        3,
+        7,
+        26
+      ],
+      "resultado": 29,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        12,
+        11,
+        31,
+        3,
+        7,
+        26
+      ],
+      "resultado": 26,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        12,
+        11,
+        31,
+        3,
+        7,
+        26
+      ],
+      "resultado": 11,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        11,
+        3,
+        7,
+        26,
+        28,
+        29
+      ],
+      "resultado": 0,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        11,
+        3,
+        7,
+        26,
+        28,
+        29
+      ],
+      "resultado": 19,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        11,
+        3,
+        7,
+        26,
+        28,
+        29
+      ],
+      "resultado": 36,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        11,
+        3,
+        7,
+        26,
+        28,
+        29
+      ],
+      "resultado": 4,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        11,
+        3,
+        7,
+        26,
+        28,
+        29
+      ],
+      "resultado": 20,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        29,
+        12,
+        19,
+        27,
+        0,
+        3
+      ],
+      "resultado": 31,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        29,
+        12,
+        19,
+        27,
+        0,
+        3
+      ],
+      "resultado": 30,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        29,
+        12,
+        19,
+        27,
+        0,
+        3
+      ],
+      "resultado": 9,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        29,
+        12,
+        19,
+        27,
+        0,
+        3
+      ],
+      "resultado": 0,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        29,
+        12,
+        19,
+        27,
+        0,
+        3
+      ],
+      "resultado": 1,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        19,
+        11,
+        0,
+        4,
+        15,
+        21
+      ],
+      "resultado": 16,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        19,
+        11,
+        0,
+        4,
+        15,
+        21
+      ],
+      "resultado": 35,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        19,
+        11,
+        0,
+        4,
+        15,
+        21
+      ],
+      "resultado": 27,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        19,
+        11,
+        0,
+        4,
+        15,
+        21
+      ],
+      "resultado": 8,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        19,
+        11,
+        0,
+        4,
+        15,
+        21
+      ],
+      "resultado": 15,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        1,
+        11,
+        31,
+        14,
+        16,
+        20
+      ],
+      "resultado": 16,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        1,
+        11,
+        31,
+        14,
+        16,
+        20
+      ],
+      "resultado": 25,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        1,
+        11,
+        31,
+        14,
+        16,
+        20
+      ],
+      "resultado": 9,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        1,
+        11,
+        31,
+        14,
+        16,
+        20
+      ],
+      "resultado": 20,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        1,
+        11,
+        31,
+        14,
+        16,
+        20
+      ],
+      "resultado": 35,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        1,
+        14,
+        16,
+        20,
+        29,
+        33,
+        12
+      ],
+      "resultado": 11,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        1,
+        14,
+        16,
+        20,
+        29,
+        33,
+        12
+      ],
+      "resultado": 31,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        1,
+        14,
+        16,
+        20,
+        29,
+        33,
+        12
+      ],
+      "resultado": 9,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        1,
+        14,
+        16,
+        20,
+        29,
+        33,
+        12
+      ],
+      "resultado": 1,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        1,
+        14,
+        16,
+        20,
+        29,
+        33,
+        12
+      ],
+      "resultado": 0,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        1,
+        9,
+        14,
+        16,
+        18
+      ],
+      "resultado": 32,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        1,
+        9,
+        14,
+        16,
+        18
+      ],
+      "resultado": 5,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        1,
+        9,
+        14,
+        16,
+        18
+      ],
+      "resultado": 26,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        1,
+        9,
+        14,
+        16,
+        18
+      ],
+      "resultado": 11,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        1,
+        9,
+        14,
+        16,
+        18
+      ],
+      "resultado": 20,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        11,
+        31,
+        1,
+        12,
+        19,
+        27
+      ],
+      "resultado": 31,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        11,
+        31,
+        1,
+        12,
+        19,
+        27
+      ],
+      "resultado": 29,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        11,
+        31,
+        1,
+        12,
+        19,
+        27
+      ],
+      "resultado": 27,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        11,
+        31,
+        1,
+        12,
+        19,
+        27
+      ],
+      "resultado": 28,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        11,
+        31,
+        1,
+        12,
+        19,
+        27
+      ],
+      "resultado": 20,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        11,
+        31,
+        1,
+        12,
+        19,
+        27
+      ],
+      "resultado": 18,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        11,
+        31,
+        1,
+        12,
+        19,
+        27
+      ],
+      "resultado": 2,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        11,
+        31,
+        1,
+        12,
+        19,
+        27
+      ],
+      "resultado": 6,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        11,
+        31,
+        1,
+        12,
+        19,
+        27
+      ],
+      "resultado": 33,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        11,
+        31,
+        1,
+        12,
+        19,
+        27
+      ],
+      "resultado": 3,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        1,
+        2,
+        9,
+        14,
+        16
+      ],
+      "resultado": 19,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        1,
+        2,
+        9,
+        14,
+        16
+      ],
+      "resultado": 34,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        1,
+        2,
+        9,
+        14,
+        16
+      ],
+      "resultado": 14,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        1,
+        2,
+        9,
+        14,
+        16
+      ],
+      "resultado": 13,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        1,
+        2,
+        9,
+        14,
+        16
+      ],
+      "resultado": 1,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        1,
+        2,
+        14,
+        16,
+        20,
+        29,
+        33
+      ],
+      "resultado": 24,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        1,
+        2,
+        14,
+        16,
+        20,
+        29,
+        33
+      ],
+      "resultado": 14,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        1,
+        2,
+        14,
+        16,
+        20,
+        29,
+        33
+      ],
+      "resultado": 22,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        1,
+        2,
+        14,
+        16,
+        20,
+        29,
+        33
+      ],
+      "resultado": 21,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        1,
+        2,
+        14,
+        16,
+        20,
+        29,
+        33
+      ],
+      "resultado": 0,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        1,
+        19,
+        0,
+        4,
+        14,
+        15
+      ],
+      "resultado": 11,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        1,
+        19,
+        0,
+        4,
+        14,
+        15
+      ],
+      "resultado": 31,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        1,
+        19,
+        0,
+        4,
+        14,
+        15
+      ],
+      "resultado": 9,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        1,
+        19,
+        0,
+        4,
+        14,
+        15
+      ],
+      "resultado": 14,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        1,
+        19,
+        0,
+        4,
+        14,
+        15
+      ],
+      "resultado": 27,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        1,
+        11,
+        9,
+        14,
+        16
+      ],
+      "resultado": 31,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        1,
+        11,
+        9,
+        14,
+        16
+      ],
+      "resultado": 16,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        1,
+        11,
+        9,
+        14,
+        16
+      ],
+      "resultado": 17,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        1,
+        11,
+        9,
+        14,
+        16
+      ],
+      "resultado": 33,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        1,
+        11,
+        9,
+        14,
+        16
+      ],
+      "resultado": 23,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        1,
+        11,
+        9,
+        14,
+        16
+      ],
+      "resultado": 2,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        1,
+        11,
+        9,
+        14,
+        16
+      ],
+      "resultado": 27,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        1,
+        11,
+        9,
+        14,
+        16
+      ],
+      "resultado": 13,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        1,
+        11,
+        9,
+        14,
+        16
+      ],
+      "resultado": 35,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        1,
+        11,
+        9,
+        14,
+        16
+      ],
+      "resultado": 28,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        29,
+        27,
+        2,
+        13,
+        30,
+        36
+      ],
+      "resultado": 26,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        29,
+        27,
+        2,
+        13,
+        30,
+        36
+      ],
+      "resultado": 18,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        29,
+        27,
+        2,
+        13,
+        30,
+        36
+      ],
+      "resultado": 17,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        29,
+        27,
+        2,
+        13,
+        30,
+        36
+      ],
+      "resultado": 20,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        29,
+        27,
+        2,
+        13,
+        30,
+        36
+      ],
+      "resultado": 13,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        29,
+        12,
+        27,
+        2,
+        3,
+        7
+      ],
+      "resultado": 27,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        12,
+        27,
+        29,
+        2,
+        3,
+        7
+      ],
+      "resultado": 4,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        12,
+        27,
+        29,
+        2,
+        3,
+        7
+      ],
+      "resultado": 12,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        12,
+        27,
+        29,
+        2,
+        3,
+        7
+      ],
+      "resultado": 3,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        12,
+        27,
+        29,
+        2,
+        3,
+        7
+      ],
+      "resultado": 6,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        3,
+        7,
+        26,
+        28,
+        29,
+        35
+      ],
+      "resultado": 27,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        3,
+        7,
+        26,
+        28,
+        29,
+        35
+      ],
+      "resultado": 0,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        3,
+        7,
+        26,
+        28,
+        29,
+        35
+      ],
+      "resultado": 22,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        3,
+        7,
+        26,
+        28,
+        29,
+        35
+      ],
+      "resultado": 15,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        3,
+        7,
+        26,
+        28,
+        29,
+        35
+      ],
+      "resultado": 36,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        27,
+        13,
+        19,
+        29,
+        30,
+        36
+      ],
+      "resultado": 8,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        27,
+        13,
+        19,
+        29,
+        30,
+        36
+      ],
+      "resultado": 21,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        27,
+        13,
+        19,
+        29,
+        30,
+        36
+      ],
+      "resultado": 18,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        27,
+        13,
+        19,
+        29,
+        30,
+        36
+      ],
+      "resultado": 14,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        11,
+        27,
+        13,
+        19,
+        29,
+        30,
+        36
+      ],
+      "resultado": 15,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        29,
+        0,
+        4,
+        15,
+        21,
+        32
+      ],
+      "resultado": 22,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        29,
+        0,
+        4,
+        15,
+        21,
+        32
+      ],
+      "resultado": 11,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        29,
+        0,
+        4,
+        15,
+        21,
+        32
+      ],
+      "resultado": 0,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        29,
+        0,
+        4,
+        15,
+        21,
+        32
+      ],
+      "resultado": 32,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        29,
+        0,
+        4,
+        15,
+        21,
+        32
+      ],
+      "resultado": 36,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        8,
+        9,
+        10,
+        15,
+        31,
+        11,
+        22
+      ],
+      "resultado": 22,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "calientes"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        19,
+        24,
+        4,
+        13,
+        22,
+        12
+      ],
+      "resultado": 14,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        19,
+        24,
+        4,
+        13,
+        22,
+        12
+      ],
+      "resultado": 21,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        19,
+        24,
+        4,
+        13,
+        22,
+        12
+      ],
+      "resultado": 13,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "calientes"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        19,
+        24,
+        4,
+        13,
+        22,
+        12
+      ],
+      "resultado": 12,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        24,
+        1,
+        13,
+        22,
+        0,
+        12
+      ],
+      "resultado": 1,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        24,
+        1,
+        13,
+        22,
+        0,
+        12
+      ],
+      "resultado": 14,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        24,
+        1,
+        13,
+        22,
+        0,
+        12
+      ],
+      "resultado": 13,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "calientes"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        24,
+        1,
+        13,
+        22,
+        0,
+        12
+      ],
+      "resultado": 24,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        24,
+        1,
+        13,
+        22,
+        0,
+        12
+      ],
+      "resultado": 5,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        13,
+        24,
+        11,
+        14,
+        16
+      ],
+      "resultado": 19,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        13,
+        24,
+        11,
+        14,
+        16
+      ],
+      "resultado": 13,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "calientes"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        13,
+        24,
+        11,
+        14,
+        16
+      ],
+      "resultado": 1,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        13,
+        24,
+        11,
+        14,
+        16
+      ],
+      "resultado": 36,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        13,
+        24,
+        11,
+        14,
+        16
+      ],
+      "resultado": 9,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        13,
+        24,
+        11,
+        14,
+        16
+      ],
+      "resultado": 2,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        13,
+        24,
+        11,
+        14,
+        16
+      ],
+      "resultado": 29,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        13,
+        24,
+        11,
+        14,
+        16
+      ],
+      "resultado": 17,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        13,
+        24,
+        11,
+        14,
+        16
+      ],
+      "resultado": 1,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "calientes"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        13,
+        24,
+        11,
+        14,
+        16
+      ],
+      "resultado": 24,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        24,
+        1,
+        13,
+        22,
+        0,
+        19
+      ],
+      "resultado": 7,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        24,
+        1,
+        13,
+        22,
+        0,
+        19
+      ],
+      "resultado": 11,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        24,
+        1,
+        13,
+        22,
+        0,
+        19
+      ],
+      "resultado": 30,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        24,
+        1,
+        13,
+        22,
+        0,
+        19
+      ],
+      "resultado": 2,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        24,
+        1,
+        13,
+        22,
+        0,
+        19
+      ],
+      "resultado": 26,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        2,
+        6,
+        13,
+        17,
+        22,
+        25
+      ],
+      "resultado": 22,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        2,
+        6,
+        13,
+        17,
+        22,
+        25
+      ],
+      "resultado": 35,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        2,
+        6,
+        13,
+        17,
+        22,
+        25
+      ],
+      "resultado": 33,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        2,
+        6,
+        13,
+        17,
+        22,
+        25
+      ],
+      "resultado": 34,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        2,
+        6,
+        13,
+        17,
+        22,
+        25
+      ],
+      "resultado": 20,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        20,
+        1,
+        3,
+        7,
+        13,
+        26
+      ],
+      "resultado": 9,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        20,
+        1,
+        3,
+        7,
+        13,
+        26
+      ],
+      "resultado": 10,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        20,
+        1,
+        3,
+        7,
+        13,
+        26
+      ],
+      "resultado": 27,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        20,
+        1,
+        3,
+        7,
+        13,
+        26
+      ],
+      "resultado": 25,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        20,
+        1,
+        3,
+        7,
+        13,
+        26
+      ],
+      "resultado": 4,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        20,
+        1,
+        22,
+        0,
+        19,
+        24
+      ],
+      "resultado": 18,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        20,
+        1,
+        22,
+        0,
+        19,
+        24
+      ],
+      "resultado": 5,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        20,
+        1,
+        22,
+        0,
+        19,
+        24
+      ],
+      "resultado": 33,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        20,
+        1,
+        22,
+        0,
+        19,
+        24
+      ],
+      "resultado": 23,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        20,
+        1,
+        22,
+        0,
+        19,
+        24
+      ],
+      "resultado": 10,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        24,
+        5,
+        8,
+        10,
+        23,
+        20,
+        1
+      ],
+      "resultado": 8,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        24,
+        5,
+        8,
+        10,
+        23,
+        20,
+        1
+      ],
+      "resultado": 18,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        24,
+        5,
+        8,
+        10,
+        23,
+        20,
+        1
+      ],
+      "resultado": 1,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        24,
+        5,
+        8,
+        10,
+        23,
+        20,
+        1
+      ],
+      "resultado": 6,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        24,
+        5,
+        8,
+        10,
+        23,
+        20,
+        1
+      ],
+      "resultado": 35,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        24,
+        5,
+        8,
+        10,
+        23,
+        20,
+        1
+      ],
+      "resultado": 5,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        24,
+        5,
+        8,
+        10,
+        23,
+        20,
+        1
+      ],
+      "resultado": 8,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        24,
+        5,
+        8,
+        10,
+        23,
+        20,
+        1
+      ],
+      "resultado": 16,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        24,
+        5,
+        8,
+        10,
+        23,
+        20,
+        1
+      ],
+      "resultado": 22,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        24,
+        5,
+        8,
+        10,
+        23,
+        20,
+        1
+      ],
+      "resultado": 23,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        24,
+        5,
+        8,
+        10,
+        23,
+        20,
+        1
+      ],
+      "resultado": 34,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        24,
+        5,
+        8,
+        10,
+        23,
+        20,
+        1
+      ],
+      "resultado": 16,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        24,
+        5,
+        8,
+        10,
+        23,
+        20,
+        1
+      ],
+      "resultado": 12,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        24,
+        5,
+        8,
+        10,
+        23,
+        20,
+        1
+      ],
+      "resultado": 26,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        24,
+        5,
+        8,
+        10,
+        23,
+        20,
+        1
+      ],
+      "resultado": 21,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        24,
+        20,
+        1,
+        3,
+        5,
+        7
+      ],
+      "resultado": 35,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        24,
+        20,
+        1,
+        3,
+        5,
+        7
+      ],
+      "resultado": 15,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        24,
+        20,
+        1,
+        3,
+        5,
+        7
+      ],
+      "resultado": 12,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        24,
+        20,
+        1,
+        3,
+        5,
+        7
+      ],
+      "resultado": 10,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        24,
+        20,
+        1,
+        3,
+        5,
+        7
+      ],
+      "resultado": 5,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        24,
+        3,
+        7,
+        26,
+        28,
+        35
+      ],
+      "resultado": 22,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        24,
+        3,
+        7,
+        26,
+        28,
+        35
+      ],
+      "resultado": 11,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        24,
+        3,
+        7,
+        26,
+        28,
+        35
+      ],
+      "resultado": 9,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        24,
+        3,
+        7,
+        26,
+        28,
+        35
+      ],
+      "resultado": 7,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        24,
+        3,
+        7,
+        26,
+        28,
+        35
+      ],
+      "resultado": 22,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        22,
+        0,
+        19,
+        24,
+        3,
+        4
+      ],
+      "resultado": 13,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        22,
+        0,
+        19,
+        24,
+        3,
+        4
+      ],
+      "resultado": 35,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        22,
+        0,
+        19,
+        24,
+        3,
+        4
+      ],
+      "resultado": 30,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        22,
+        0,
+        19,
+        24,
+        3,
+        4
+      ],
+      "resultado": 9,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        12,
+        22,
+        0,
+        19,
+        24,
+        3,
+        4
+      ],
+      "resultado": 25,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        22,
+        9,
+        13,
+        18,
+        29,
+        31,
+        12
+      ],
+      "resultado": 17,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        22,
+        9,
+        13,
+        18,
+        29,
+        31,
+        12
+      ],
+      "resultado": 1,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        22,
+        9,
+        13,
+        18,
+        29,
+        31,
+        12
+      ],
+      "resultado": 33,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        22,
+        9,
+        13,
+        18,
+        29,
+        31,
+        12
+      ],
+      "resultado": 27,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        22,
+        9,
+        13,
+        18,
+        29,
+        31,
+        12
+      ],
+      "resultado": 26,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        13,
+        12,
+        20,
+        1,
+        11,
+        22,
+        27
+      ],
+      "resultado": 16,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        13,
+        12,
+        20,
+        1,
+        11,
+        22,
+        27
+      ],
+      "resultado": 31,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        13,
+        12,
+        20,
+        1,
+        11,
+        22,
+        27
+      ],
+      "resultado": 29,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        13,
+        12,
+        20,
+        1,
+        11,
+        22,
+        27
+      ],
+      "resultado": 15,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        13,
+        12,
+        20,
+        1,
+        11,
+        22,
+        27
+      ],
+      "resultado": 16,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        14,
+        16,
+        33,
+        22,
+        0
+      ],
+      "resultado": 34,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        14,
+        16,
+        33,
+        22,
+        0
+      ],
+      "resultado": 33,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        14,
+        16,
+        33,
+        22,
+        0
+      ],
+      "resultado": 13,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        14,
+        16,
+        33,
+        22,
+        0
+      ],
+      "resultado": 31,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        14,
+        16,
+        33,
+        22,
+        0
+      ],
+      "resultado": 30,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        22,
+        9,
+        13,
+        14,
+        16
+      ],
+      "resultado": 23,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        22,
+        9,
+        13,
+        14,
+        16
+      ],
+      "resultado": 11,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        22,
+        9,
+        13,
+        14,
+        16
+      ],
+      "resultado": 9,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        22,
+        9,
+        13,
+        14,
+        16
+      ],
+      "resultado": 15,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        22,
+        9,
+        13,
+        14,
+        16
+      ],
+      "resultado": 12,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        20,
+        1,
+        22,
+        9,
+        13,
+        14,
+        16
+      ],
+      "resultado": 19,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        13,
+        0,
+        19,
+        20,
+        1,
+        4,
+        11
+      ],
+      "resultado": 17,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        13,
+        0,
+        19,
+        20,
+        1,
+        4,
+        11
+      ],
+      "resultado": 14,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        13,
+        0,
+        19,
+        20,
+        1,
+        4,
+        11
+      ],
+      "resultado": 21,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        13,
+        0,
+        19,
+        20,
+        1,
+        4,
+        11
+      ],
+      "resultado": 7,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        13,
+        0,
+        19,
+        20,
+        1,
+        4,
+        11
+      ],
+      "resultado": 3,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        12,
+        19,
+        4,
+        3,
+        7,
+        13
+      ],
+      "resultado": 25,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        12,
+        19,
+        4,
+        3,
+        7,
+        13
+      ],
+      "resultado": 19,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        12,
+        19,
+        4,
+        3,
+        7,
+        13
+      ],
+      "resultado": 6,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        12,
+        19,
+        4,
+        3,
+        7,
+        13
+      ],
+      "resultado": 21,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        12,
+        19,
+        4,
+        3,
+        7,
+        13
+      ],
+      "resultado": 32,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        19,
+        4,
+        15,
+        21,
+        32,
+        12
+      ],
+      "resultado": 29,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        19,
+        4,
+        15,
+        21,
+        32,
+        12
+      ],
+      "resultado": 6,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        19,
+        4,
+        15,
+        21,
+        32,
+        12
+      ],
+      "resultado": 26,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        19,
+        4,
+        15,
+        21,
+        32,
+        12
+      ],
+      "resultado": 19,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        19,
+        4,
+        15,
+        21,
+        32,
+        12
+      ],
+      "resultado": 5,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        19,
+        4,
+        6,
+        15,
+        21,
+        32
+      ],
+      "resultado": 10,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        19,
+        4,
+        6,
+        15,
+        21,
+        32
+      ],
+      "resultado": 0,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        19,
+        4,
+        6,
+        15,
+        21,
+        32
+      ],
+      "resultado": 11,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        19,
+        4,
+        6,
+        15,
+        21,
+        32
+      ],
+      "resultado": 36,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        19,
+        4,
+        6,
+        15,
+        21,
+        32
+      ],
+      "resultado": 34,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        19,
+        4,
+        24,
+        13,
+        15,
+        21
+      ],
+      "resultado": 23,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        19,
+        4,
+        24,
+        13,
+        15,
+        21
+      ],
+      "resultado": 32,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        19,
+        4,
+        24,
+        13,
+        15,
+        21
+      ],
+      "resultado": 21,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        21,
+        32,
+        5,
+        10,
+        0,
+        4,
+        15
+      ],
+      "resultado": 22,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        21,
+        32,
+        5,
+        10,
+        0,
+        4,
+        15
+      ],
+      "resultado": 26,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        21,
+        32,
+        5,
+        10,
+        0,
+        4,
+        15
+      ],
+      "resultado": 22,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        21,
+        32,
+        5,
+        10,
+        0,
+        4,
+        15
+      ],
+      "resultado": 29,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        21,
+        32,
+        5,
+        10,
+        0,
+        4,
+        15
+      ],
+      "resultado": 2,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        21,
+        32,
+        5,
+        10,
+        0,
+        4,
+        15
+      ],
+      "resultado": 1,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        21,
+        32,
+        5,
+        10,
+        0,
+        4,
+        15
+      ],
+      "resultado": 15,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        21,
+        22,
+        32,
+        9,
+        0,
+        4,
+        15
+      ],
+      "resultado": 1,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        21,
+        22,
+        32,
+        9,
+        0,
+        4,
+        15
+      ],
+      "resultado": 35,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        21,
+        22,
+        32,
+        9,
+        0,
+        4,
+        15
+      ],
+      "resultado": 26,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        21,
+        22,
+        32,
+        9,
+        0,
+        4,
+        15
+      ],
+      "resultado": 4,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        1,
+        5,
+        14,
+        0,
+        4,
+        13,
+        21,
+        32,
+        2,
+        7
+      ],
+      "resultado": 34,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        1,
+        5,
+        14,
+        0,
+        4,
+        13,
+        21,
+        32,
+        2,
+        7
+      ],
+      "resultado": 10,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        1,
+        5,
+        14,
+        0,
+        4,
+        13,
+        21,
+        32,
+        2,
+        7
+      ],
+      "resultado": 17,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        1,
+        5,
+        14,
+        0,
+        4,
+        13,
+        21,
+        32,
+        2,
+        7
+      ],
+      "resultado": 1,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        1,
+        5,
+        14,
+        0,
+        4,
+        13,
+        21,
+        32,
+        2,
+        7
+      ],
+      "resultado": 22,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        1,
+        5,
+        14,
+        6,
+        13,
+        17,
+        25,
+        34,
+        7
+      ],
+      "resultado": 15,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        1,
+        5,
+        14,
+        6,
+        13,
+        17,
+        25,
+        34,
+        7
+      ],
+      "resultado": 36,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        1,
+        5,
+        14,
+        6,
+        13,
+        17,
+        25,
+        34,
+        7
+      ],
+      "resultado": 30,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        1,
+        5,
+        14,
+        6,
+        13,
+        17,
+        25,
+        34,
+        7
+      ],
+      "resultado": 10,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        1,
+        5,
+        14,
+        6,
+        13,
+        17,
+        25,
+        34,
+        7
+      ],
+      "resultado": 19,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        13,
+        2,
+        5,
+        0,
+        4,
+        10,
+        11,
+        21,
+        27,
+        30
+      ],
+      "resultado": 26,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        13,
+        2,
+        5,
+        0,
+        4,
+        10,
+        11,
+        21,
+        27,
+        30
+      ],
+      "resultado": 18,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        13,
+        2,
+        5,
+        0,
+        4,
+        10,
+        11,
+        21,
+        27,
+        30
+      ],
+      "resultado": 20,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        13,
+        2,
+        5,
+        0,
+        4,
+        10,
+        11,
+        21,
+        27,
+        30
+      ],
+      "resultado": 12,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        13,
+        2,
+        5,
+        0,
+        4,
+        10,
+        11,
+        21,
+        27,
+        30
+      ],
+      "resultado": 11,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        13,
+        7,
+        18,
+        0,
+        4,
+        11,
+        21,
+        27,
+        30,
+        32
+      ],
+      "resultado": 11,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        13,
+        7,
+        18,
+        0,
+        4,
+        11,
+        21,
+        27,
+        30,
+        32
+      ],
+      "resultado": 36,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        14,
+        33,
+        1,
+        16,
+        20,
+        8,
+        24,
+        13,
+        5,
+        10
+      ],
+      "resultado": 7,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        14,
+        33,
+        1,
+        16,
+        20,
+        8,
+        24,
+        13,
+        5,
+        10
+      ],
+      "resultado": 22,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        14,
+        33,
+        1,
+        16,
+        20,
+        8,
+        24,
+        13,
+        5,
+        10
+      ],
+      "resultado": 0,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        13,
+        14,
+        33,
+        11,
+        27,
+        29,
+        30,
+        36,
+        4,
+        15
+      ],
+      "resultado": 0,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        4,
+        15,
+        19,
+        21,
+        27,
+        32,
+        9,
+        11,
+        13
+      ],
+      "resultado": 34,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        4,
+        15,
+        19,
+        21,
+        27,
+        32,
+        9,
+        11,
+        13
+      ],
+      "resultado": 26,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        4,
+        15,
+        19,
+        21,
+        27,
+        32,
+        9,
+        11,
+        13
+      ],
+      "resultado": 3,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        4,
+        15,
+        19,
+        21,
+        27,
+        32,
+        9,
+        11,
+        13
+      ],
+      "resultado": 31,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        4,
+        15,
+        19,
+        21,
+        27,
+        32,
+        9,
+        11,
+        13
+      ],
+      "resultado": 17,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        2,
+        4,
+        11,
+        13,
+        15,
+        19,
+        21,
+        27,
+        30
+      ],
+      "resultado": 12,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        2,
+        4,
+        11,
+        13,
+        15,
+        19,
+        21,
+        27,
+        30
+      ],
+      "resultado": 19,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        2,
+        4,
+        11,
+        13,
+        15,
+        19,
+        21,
+        27,
+        30
+      ],
+      "resultado": 21,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        2,
+        4,
+        11,
+        13,
+        15,
+        19,
+        21,
+        27,
+        30
+      ],
+      "resultado": 33,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        26,
+        3,
+        7,
+        12,
+        19,
+        28,
+        34,
+        35,
+        36,
+        0
+      ],
+      "resultado": 21,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        21,
+        0,
+        4,
+        15,
+        32,
+        26,
+        3,
+        7,
+        12
+      ],
+      "resultado": 34,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        21,
+        0,
+        4,
+        15,
+        32,
+        26,
+        3,
+        7,
+        12
+      ],
+      "resultado": 0,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        21,
+        0,
+        4,
+        15,
+        32,
+        26,
+        3,
+        7,
+        12
+      ],
+      "resultado": 0,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        21,
+        0,
+        4,
+        15,
+        32,
+        26,
+        3,
+        7,
+        12
+      ],
+      "resultado": 35,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        21,
+        0,
+        4,
+        15,
+        32,
+        26,
+        3,
+        7,
+        12
+      ],
+      "resultado": 7,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        26,
+        32,
+        3,
+        7,
+        12
+      ],
+      "resultado": 24,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        26,
+        32,
+        3,
+        7,
+        12
+      ],
+      "resultado": 0,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        26,
+        32,
+        3,
+        7,
+        12
+      ],
+      "resultado": 9,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        26,
+        32,
+        3,
+        7,
+        12
+      ],
+      "resultado": 34,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        26,
+        32,
+        3,
+        7,
+        12
+      ],
+      "resultado": 27,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        26,
+        34,
+        2,
+        3
+      ],
+      "resultado": 0,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        26,
+        34,
+        2,
+        3
+      ],
+      "resultado": 6,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        26,
+        34,
+        2,
+        3
+      ],
+      "resultado": 14,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        26,
+        34,
+        2,
+        3
+      ],
+      "resultado": 4,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        26,
+        34,
+        2,
+        3
+      ],
+      "resultado": 18,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        31,
+        32,
+        34,
+        2,
+        6
+      ],
+      "resultado": 6,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        31,
+        32,
+        34,
+        2,
+        6
+      ],
+      "resultado": 0,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        31,
+        32,
+        34,
+        2,
+        6
+      ],
+      "resultado": 16,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        31,
+        32,
+        34,
+        2,
+        6
+      ],
+      "resultado": 4,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        31,
+        32,
+        34,
+        2,
+        6
+      ],
+      "resultado": 2,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        34,
+        2,
+        6,
+        14
+      ],
+      "resultado": 3,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        34,
+        2,
+        6,
+        14
+      ],
+      "resultado": 32,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        34,
+        2,
+        6,
+        14
+      ],
+      "resultado": 32,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        34,
+        2,
+        6,
+        14
+      ],
+      "resultado": 0,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        34,
+        2,
+        6,
+        14
+      ],
+      "resultado": 0,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        34,
+        2,
+        6,
+        17
+      ],
+      "resultado": 2,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        34,
+        2,
+        6,
+        17
+      ],
+      "resultado": 15,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        34,
+        2,
+        6,
+        17
+      ],
+      "resultado": 29,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        34,
+        2,
+        6,
+        17
+      ],
+      "resultado": 0,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        34,
+        2,
+        6,
+        17
+      ],
+      "resultado": 4,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        34,
+        2,
+        6,
+        17
+      ],
+      "resultado": 22,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        34,
+        2,
+        6,
+        17
+      ],
+      "resultado": 25,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        34,
+        2,
+        6,
+        17
+      ],
+      "resultado": 12,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        34,
+        2,
+        6,
+        17
+      ],
+      "resultado": 28,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        34,
+        2,
+        6,
+        17
+      ],
+      "resultado": 23,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        26,
+        31,
+        34,
+        2
+      ],
+      "resultado": 11,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        26,
+        31,
+        34,
+        2
+      ],
+      "resultado": 6,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        26,
+        31,
+        34,
+        2
+      ],
+      "resultado": 12,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        26,
+        31,
+        34,
+        2
+      ],
+      "resultado": 35,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        0,
+        4,
+        15,
+        21,
+        32,
+        26,
+        31,
+        34,
+        2
+      ],
+      "resultado": 8,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        26,
+        3,
+        7,
+        12,
+        28,
+        35,
+        10,
+        23,
+        34,
+        2
+      ],
+      "resultado": 7,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        26,
+        3,
+        7,
+        12,
+        28,
+        35,
+        10,
+        23,
+        34,
+        2
+      ],
+      "resultado": 15,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        26,
+        3,
+        7,
+        12,
+        28,
+        35,
+        10,
+        23,
+        34,
+        2
+      ],
+      "resultado": 27,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        26,
+        3,
+        7,
+        12,
+        28,
+        35,
+        10,
+        23,
+        34,
+        2
+      ],
+      "resultado": 5,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        26,
+        3,
+        7,
+        12,
+        28,
+        35,
+        10,
+        23,
+        34,
+        2
+      ],
+      "resultado": 18,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        10,
+        23,
+        26,
+        3,
+        5,
+        7,
+        8,
+        12,
+        24,
+        28
+      ],
+      "resultado": 7,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        10,
+        23,
+        26,
+        3,
+        5,
+        7,
+        8,
+        12,
+        24,
+        28
+      ],
+      "resultado": 33,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        10,
+        23,
+        26,
+        3,
+        5,
+        7,
+        8,
+        12,
+        24,
+        28
+      ],
+      "resultado": 34,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        10,
+        23,
+        26,
+        3,
+        5,
+        7,
+        8,
+        12,
+        24,
+        28
+      ],
+      "resultado": 31,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        10,
+        23,
+        26,
+        3,
+        5,
+        7,
+        8,
+        12,
+        24,
+        28
+      ],
+      "resultado": 20,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        10,
+        23,
+        26,
+        3,
+        5,
+        7,
+        8,
+        12,
+        24,
+        28
+      ],
+      "resultado": 6,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        10,
+        23,
+        26,
+        3,
+        5,
+        7,
+        8,
+        12,
+        24,
+        28
+      ],
+      "resultado": 9,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        31,
+        9,
+        10,
+        18,
+        22,
+        23,
+        29,
+        34,
+        2,
+        5
+      ],
+      "resultado": 12,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        31,
+        9,
+        10,
+        18,
+        22,
+        23,
+        29,
+        34,
+        2,
+        5
+      ],
+      "resultado": 17,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        31,
+        9,
+        10,
+        18,
+        22,
+        23,
+        29,
+        34,
+        2,
+        5
+      ],
+      "resultado": 29,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        31,
+        9,
+        10,
+        18,
+        22,
+        23,
+        29,
+        34,
+        2,
+        5
+      ],
+      "resultado": 7,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        31,
+        9,
+        10,
+        18,
+        22,
+        23,
+        29,
+        34,
+        2,
+        5
+      ],
+      "resultado": 18,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        31,
+        9,
+        10,
+        18,
+        22,
+        23,
+        29,
+        34,
+        2,
+        5
+      ],
+      "resultado": 6,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        31,
+        9,
+        18,
+        22,
+        29,
+        34,
+        2,
+        6,
+        17,
+        25
+      ],
+      "resultado": 36,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        31,
+        9,
+        18,
+        22,
+        29,
+        34,
+        2,
+        6,
+        17,
+        25
+      ],
+      "resultado": 3,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        31,
+        9,
+        18,
+        22,
+        29,
+        34,
+        2,
+        6,
+        17,
+        25
+      ],
+      "resultado": 2,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        31,
+        9,
+        18,
+        22,
+        29,
+        34,
+        2,
+        6,
+        17,
+        25
+      ],
+      "resultado": 22,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        31,
+        9,
+        18,
+        22,
+        29,
+        34,
+        2,
+        6,
+        17,
+        25
+      ],
+      "resultado": 16,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        31,
+        9,
+        18,
+        22,
+        29,
+        34,
+        2,
+        6,
+        17,
+        25
+      ],
+      "resultado": 8,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        31,
+        9,
+        18,
+        22,
+        29,
+        34,
+        2,
+        6,
+        17,
+        25
+      ],
+      "resultado": 12,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        31,
+        9,
+        18,
+        22,
+        29,
+        34,
+        2,
+        6,
+        17,
+        25
+      ],
+      "resultado": 11,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        31,
+        9,
+        18,
+        22,
+        29,
+        34,
+        2,
+        6,
+        17,
+        25
+      ],
+      "resultado": 15,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        31,
+        9,
+        18,
+        22,
+        29,
+        34,
+        2,
+        6,
+        17,
+        25
+      ],
+      "resultado": 28,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        31,
+        9,
+        18,
+        22,
+        29,
+        34,
+        2,
+        6,
+        17,
+        25
+      ],
+      "resultado": 31,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        26,
+        3,
+        7,
+        12,
+        28,
+        31,
+        34,
+        35,
+        36,
+        2
+      ],
+      "resultado": 9,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        26,
+        3,
+        7,
+        12,
+        28,
+        31,
+        34,
+        35,
+        36,
+        2
+      ],
+      "resultado": 32,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        26,
+        3,
+        7,
+        12,
+        28,
+        31,
+        34,
+        35,
+        36,
+        2
+      ],
+      "resultado": 20,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        26,
+        3,
+        7,
+        12,
+        28,
+        31,
+        34,
+        35,
+        36,
+        2
+      ],
+      "resultado": 35,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        26,
+        3,
+        7,
+        12,
+        28,
+        31,
+        34,
+        35,
+        36,
+        2
+      ],
+      "resultado": 19,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        26,
+        0,
+        3,
+        4,
+        7,
+        12,
+        15,
+        21,
+        28
+      ],
+      "resultado": 8,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        26,
+        0,
+        3,
+        4,
+        7,
+        12,
+        15,
+        21,
+        28
+      ],
+      "resultado": 13,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        26,
+        0,
+        3,
+        4,
+        7,
+        12,
+        15,
+        21,
+        28
+      ],
+      "resultado": 34,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        26,
+        0,
+        3,
+        4,
+        7,
+        12,
+        15,
+        21,
+        28
+      ],
+      "resultado": 15,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        26,
+        0,
+        3,
+        4,
+        7,
+        12,
+        15,
+        21,
+        28
+      ],
+      "resultado": 25,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        32,
+        0,
+        4,
+        15,
+        21,
+        31,
+        34,
+        2,
+        6
+      ],
+      "resultado": 36,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        19,
+        32,
+        0,
+        4,
+        15,
+        21,
+        31,
+        34,
+        2,
+        6
+      ],
+      "resultado": 19,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "calientes"
+      ]
+    },
+    {
+      "prediccion": [
+        18,
+        31,
+        9,
+        22,
+        29,
+        14,
+        1,
+        11,
+        13,
+        16
+      ],
+      "resultado": 17,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        18,
+        31,
+        9,
+        22,
+        29,
+        14,
+        1,
+        11,
+        13,
+        16
+      ],
+      "resultado": 34,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        18,
+        31,
+        9,
+        22,
+        29,
+        14,
+        1,
+        11,
+        13,
+        16
+      ],
+      "resultado": 11,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        18,
+        31,
+        9,
+        22,
+        29,
+        14,
+        1,
+        11,
+        13,
+        16
+      ],
+      "resultado": 25,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        18,
+        31,
+        9,
+        22,
+        29,
+        14,
+        1,
+        11,
+        13,
+        16
+      ],
+      "resultado": 20,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        18,
+        25,
+        31,
+        2,
+        6,
+        9,
+        14,
+        17,
+        22,
+        29
+      ],
+      "resultado": 27,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        18,
+        25,
+        31,
+        2,
+        6,
+        9,
+        14,
+        17,
+        22,
+        29
+      ],
+      "resultado": 4,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        18,
+        25,
+        31,
+        2,
+        6,
+        9,
+        14,
+        17,
+        22,
+        29
+      ],
+      "resultado": 28,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        18,
+        25,
+        31,
+        2,
+        6,
+        9,
+        14,
+        17,
+        22,
+        29
+      ],
+      "resultado": 19,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        18,
+        25,
+        31,
+        2,
+        6,
+        9,
+        14,
+        17,
+        22,
+        29
+      ],
+      "resultado": 6,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        17,
+        25,
+        34,
+        21,
+        0,
+        4,
+        11,
+        13
+      ],
+      "resultado": 9,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        17,
+        25,
+        34,
+        21,
+        0,
+        4,
+        11,
+        13
+      ],
+      "resultado": 15,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        17,
+        25,
+        34,
+        21,
+        0,
+        4,
+        11,
+        13
+      ],
+      "resultado": 4,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        17,
+        25,
+        34,
+        21,
+        0,
+        4,
+        11,
+        13
+      ],
+      "resultado": 24,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        17,
+        25,
+        34,
+        21,
+        0,
+        4,
+        11,
+        13
+      ],
+      "resultado": 31,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        21,
+        0,
+        4,
+        15,
+        19,
+        32,
+        18,
+        31,
+        9,
+        14
+      ],
+      "resultado": 32,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        12,
+        23,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "resultado": 26,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        12,
+        23,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "resultado": 23,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "calientes"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        12,
+        23,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "resultado": 17,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        12,
+        23,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "resultado": 28,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        12,
+        23,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "resultado": 0,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        12,
+        3,
+        26,
+        28,
+        35,
+        23,
+        0,
+        2,
+        4
+      ],
+      "resultado": 31,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        12,
+        3,
+        26,
+        28,
+        35,
+        23,
+        0,
+        2,
+        4
+      ],
+      "resultado": 23,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        12,
+        3,
+        26,
+        28,
+        35,
+        23,
+        0,
+        2,
+        4
+      ],
+      "resultado": 13,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        12,
+        3,
+        26,
+        28,
+        35,
+        23,
+        0,
+        2,
+        4
+      ],
+      "resultado": 36,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        12,
+        3,
+        26,
+        28,
+        35,
+        23,
+        0,
+        2,
+        4
+      ],
+      "resultado": 3,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        12,
+        3,
+        23,
+        26,
+        28,
+        35,
+        2,
+        5,
+        6
+      ],
+      "resultado": 32,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        12,
+        3,
+        23,
+        26,
+        28,
+        35,
+        2,
+        5,
+        6
+      ],
+      "resultado": 19,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        12,
+        3,
+        23,
+        26,
+        28,
+        35,
+        2,
+        5,
+        6
+      ],
+      "resultado": 14,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        12,
+        3,
+        23,
+        26,
+        28,
+        35,
+        2,
+        5,
+        6
+      ],
+      "resultado": 34,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        12,
+        3,
+        23,
+        26,
+        28,
+        35,
+        2,
+        5,
+        6
+      ],
+      "resultado": 25,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        2,
+        4,
+        6,
+        15,
+        19,
+        21,
+        32,
+        7,
+        11
+      ],
+      "resultado": 17,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        2,
+        4,
+        6,
+        15,
+        19,
+        21,
+        32,
+        7,
+        11
+      ],
+      "resultado": 0,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        2,
+        4,
+        6,
+        15,
+        19,
+        21,
+        32,
+        7,
+        11
+      ],
+      "resultado": 24,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        2,
+        4,
+        6,
+        15,
+        19,
+        21,
+        32,
+        7,
+        11
+      ],
+      "resultado": 18,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        2,
+        4,
+        6,
+        15,
+        19,
+        21,
+        32,
+        7,
+        11
+      ],
+      "resultado": 21,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        2,
+        4,
+        6,
+        15,
+        19,
+        21,
+        32,
+        17,
+        25
+      ],
+      "resultado": 15,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        2,
+        4,
+        6,
+        15,
+        19,
+        21,
+        32,
+        17,
+        25
+      ],
+      "resultado": 1,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        9,
+        2,
+        6,
+        17,
+        18,
+        22,
+        25,
+        29,
+        31,
+        34
+      ],
+      "resultado": 5,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        9,
+        2,
+        6,
+        17,
+        18,
+        22,
+        25,
+        29,
+        31,
+        34
+      ],
+      "resultado": 0,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        9,
+        2,
+        6,
+        17,
+        18,
+        22,
+        25,
+        29,
+        31,
+        34
+      ],
+      "resultado": 25,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        17,
+        25,
+        34,
+        8,
+        9,
+        0,
+        1,
+        5
+      ],
+      "resultado": 12,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        17,
+        25,
+        34,
+        8,
+        9,
+        0,
+        1,
+        5
+      ],
+      "resultado": 35,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        17,
+        25,
+        34,
+        8,
+        9,
+        0,
+        1,
+        5
+      ],
+      "resultado": 30,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        8,
+        17,
+        25,
+        34,
+        0,
+        3,
+        5,
+        7
+      ],
+      "resultado": 14,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        8,
+        17,
+        25,
+        34,
+        0,
+        3,
+        5,
+        7
+      ],
+      "resultado": 1,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        8,
+        17,
+        25,
+        34,
+        0,
+        3,
+        5,
+        7
+      ],
+      "resultado": 29,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        1,
+        8,
+        0,
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "resultado": 21,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        1,
+        8,
+        0,
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "resultado": 29,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        1,
+        8,
+        0,
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "resultado": 10,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        1,
+        9,
+        32,
+        3,
+        4,
+        7,
+        8,
+        12,
+        14
+      ],
+      "resultado": 32,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        1,
+        9,
+        32,
+        3,
+        4,
+        7,
+        8,
+        12,
+        14
+      ],
+      "resultado": 9,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        0,
+        1,
+        9,
+        32,
+        3,
+        4,
+        7,
+        8,
+        12,
+        14
+      ],
+      "resultado": 22,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        9,
+        18,
+        22,
+        29,
+        31,
+        0,
+        1,
+        32,
+        4,
+        8
+      ],
+      "resultado": 16,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        9,
+        18,
+        22,
+        29,
+        31,
+        0,
+        1,
+        32,
+        4,
+        8
+      ],
+      "resultado": 35,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        9,
+        18,
+        22,
+        29,
+        31,
+        0,
+        1,
+        32,
+        4,
+        8
+      ],
+      "resultado": 30,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        9,
+        18,
+        22,
+        29,
+        31,
+        0,
+        1,
+        32,
+        4,
+        8
+      ],
+      "resultado": 13,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        9,
+        18,
+        22,
+        29,
+        31,
+        0,
+        1,
+        32,
+        4,
+        8
+      ],
+      "resultado": 34,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        9,
+        18,
+        22,
+        29,
+        31,
+        0,
+        1,
+        32,
+        4,
+        8
+      ],
+      "resultado": 4,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        9,
+        0,
+        18,
+        22,
+        29,
+        31,
+        32,
+        1,
+        4,
+        8
+      ],
+      "resultado": 6,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        9,
+        0,
+        18,
+        22,
+        29,
+        31,
+        32,
+        1,
+        4,
+        8
+      ],
+      "resultado": 24,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        9,
+        0,
+        18,
+        22,
+        29,
+        31,
+        32,
+        1,
+        4,
+        8
+      ],
+      "resultado": 2,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        9,
+        17,
+        25,
+        34,
+        0,
+        1,
+        8,
+        11
+      ],
+      "resultado": 8,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        9,
+        17,
+        25,
+        34,
+        0,
+        1,
+        8,
+        11
+      ],
+      "resultado": 25,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        9,
+        17,
+        25,
+        34,
+        0,
+        1,
+        8,
+        11
+      ],
+      "resultado": 30,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        17,
+        25,
+        34,
+        8,
+        11,
+        13,
+        27,
+        30
+      ],
+      "resultado": 11,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        17,
+        25,
+        34,
+        8,
+        11,
+        13,
+        27,
+        30
+      ],
+      "resultado": 1,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        17,
+        25,
+        34,
+        8,
+        11,
+        13,
+        27,
+        30
+      ],
+      "resultado": 24,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        8,
+        17,
+        25,
+        34,
+        5,
+        10,
+        23,
+        24
+      ],
+      "resultado": 2,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        8,
+        17,
+        25,
+        34,
+        5,
+        10,
+        23,
+        24
+      ],
+      "resultado": 34,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        8,
+        17,
+        25,
+        34,
+        5,
+        10,
+        23,
+        24
+      ],
+      "resultado": 35,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        8,
+        17,
+        25,
+        34,
+        5,
+        10,
+        23,
+        24
+      ],
+      "resultado": 5,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        8,
+        17,
+        25,
+        34,
+        5,
+        10,
+        23,
+        24
+      ],
+      "resultado": 0,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        8,
+        17,
+        25,
+        34,
+        5,
+        10,
+        23,
+        24
+      ],
+      "resultado": 29,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        2,
+        6,
+        8,
+        17,
+        25,
+        34,
+        0,
+        1,
+        5,
+        9
+      ],
+      "resultado": 3,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        7,
+        29,
+        0,
+        1,
+        3,
+        9,
+        12,
+        15,
+        18
+      ],
+      "resultado": 5,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        7,
+        29,
+        0,
+        1,
+        3,
+        9,
+        12,
+        15,
+        18
+      ],
+      "resultado": 27,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        7,
+        29,
+        0,
+        1,
+        3,
+        9,
+        12,
+        15,
+        18
+      ],
+      "resultado": 19,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        0,
+        7,
+        15,
+        19,
+        21,
+        29,
+        32,
+        3,
+        5
+      ],
+      "resultado": 16,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        0,
+        7,
+        15,
+        19,
+        21,
+        29,
+        32,
+        3,
+        5
+      ],
+      "resultado": 29,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "calientes"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        0,
+        7,
+        15,
+        19,
+        21,
+        29,
+        32,
+        3,
+        5
+      ],
+      "resultado": 25,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        4,
+        7,
+        9,
+        18,
+        22,
+        31,
+        0,
+        1,
+        2
+      ],
+      "resultado": 35,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        4,
+        7,
+        9,
+        18,
+        22,
+        31,
+        0,
+        1,
+        2
+      ],
+      "resultado": 8,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        4,
+        7,
+        9,
+        18,
+        22,
+        31,
+        0,
+        1,
+        2
+      ],
+      "resultado": 26,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        3,
+        12,
+        26,
+        28,
+        35,
+        4,
+        29,
+        0,
+        5
+      ],
+      "resultado": 5,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "calientes",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        3,
+        12,
+        26,
+        28,
+        35,
+        4,
+        29,
+        0,
+        5
+      ],
+      "resultado": 32,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        7,
+        3,
+        12,
+        26,
+        28,
+        35,
+        4,
+        29,
+        0,
+        5
+      ],
+      "resultado": 18,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        29,
+        0,
+        7,
+        9,
+        15,
+        18,
+        19,
+        21,
+        22
+      ],
+      "resultado": 10,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        29,
+        0,
+        7,
+        9,
+        15,
+        18,
+        19,
+        21,
+        22
+      ],
+      "resultado": 36,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        29,
+        0,
+        7,
+        9,
+        15,
+        18,
+        19,
+        21,
+        22
+      ],
+      "resultado": 21,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        0,
+        7,
+        15,
+        19,
+        21,
+        29,
+        32,
+        3,
+        5
+      ],
+      "resultado": 11,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        0,
+        7,
+        15,
+        19,
+        21,
+        29,
+        32,
+        3,
+        5
+      ],
+      "resultado": 31,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        0,
+        7,
+        15,
+        19,
+        21,
+        29,
+        32,
+        3,
+        5
+      ],
+      "resultado": 22,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        9,
+        18,
+        22,
+        31,
+        4,
+        7,
+        0,
+        3,
+        11
+      ],
+      "resultado": 35,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        9,
+        18,
+        22,
+        31,
+        4,
+        7,
+        0,
+        3,
+        11
+      ],
+      "resultado": 34,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        9,
+        18,
+        22,
+        31,
+        4,
+        7,
+        0,
+        3,
+        11
+      ],
+      "resultado": 18,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frecuencia"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        7,
+        3,
+        4,
+        9,
+        12,
+        18,
+        22,
+        26,
+        28
+      ],
+      "resultado": 10,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        7,
+        3,
+        4,
+        9,
+        12,
+        18,
+        22,
+        26,
+        28
+      ],
+      "resultado": 22,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        7,
+        3,
+        4,
+        9,
+        12,
+        18,
+        22,
+        26,
+        28
+      ],
+      "resultado": 34,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        4,
+        7,
+        9,
+        18,
+        22,
+        31,
+        0,
+        2,
+        3
+      ],
+      "resultado": 36,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        4,
+        7,
+        9,
+        18,
+        22,
+        31,
+        0,
+        2,
+        3
+      ],
+      "resultado": 32,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        4,
+        7,
+        9,
+        18,
+        22,
+        31,
+        0,
+        2,
+        3
+      ],
+      "resultado": 1,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        0,
+        7,
+        15,
+        19,
+        21,
+        29,
+        32,
+        1,
+        3
+      ],
+      "resultado": 27,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        0,
+        7,
+        15,
+        19,
+        21,
+        29,
+        32,
+        1,
+        3
+      ],
+      "resultado": 0,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        0,
+        7,
+        15,
+        19,
+        21,
+        29,
+        32,
+        1,
+        3
+      ],
+      "resultado": 34,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        0,
+        7,
+        15,
+        19,
+        21,
+        29,
+        32,
+        2,
+        3
+      ],
+      "resultado": 31,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        4,
+        0,
+        7,
+        15,
+        19,
+        21,
+        29,
+        32,
+        2,
+        3
+      ],
+      "resultado": 23,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        5,
+        0,
+        1,
+        4,
+        8,
+        10,
+        11,
+        13,
+        15,
+        19
+      ],
+      "resultado": 14,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        9,
+        18,
+        22,
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "resultado": 11,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        9,
+        18,
+        22,
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "resultado": 22,
+      "acierto": true,
+      "criterios_acertados": [
+        "cuña",
+        "frios"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        9,
+        18,
+        22,
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "resultado": 10,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    },
+    {
+      "prediccion": [
+        29,
+        31,
+        9,
+        18,
+        22,
+        36,
+        0,
+        3,
+        4,
+        5
+      ],
+      "resultado": 2,
+      "acierto": false,
+      "criterios_acertados": [
+        "general"
+      ]
+    }
+  ],
+  "total_rondas": 594,
+  "total_aciertos": 160
+}
